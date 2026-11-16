@@ -8,10 +8,10 @@
 - Sebastián Reyes
 
 ## Profesor
-- Harold Valenzuela Coloma
+- Harold Valenzuela
 ## Auxiliar
-- Emilia Gutiérrez N.
+- Emilia Gutiérrez
 ## Ayudantes
-- Fernanda Echeverría Rojas 
-- Joaquín Zúñiga González
+- Fernanda Echeverría
+- Joaquín Zúñiga
 # Índice de contenidos
