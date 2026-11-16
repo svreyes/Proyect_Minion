@@ -1,4 +1,8 @@
 # Proyect_Minion
-Proyecto Mecatrónica Minion
+
 
 ## Integrantes
+- Macarena Quintana F.
+- Angela Fernández G.
+- Adriano Villaroel
+- Sebastián Reyes
