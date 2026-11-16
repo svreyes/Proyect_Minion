@@ -13,4 +13,4 @@
 
 ## Ayudantes
 
-## Índice de contenidos
+# Índice de contenidos
