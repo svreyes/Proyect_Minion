@@ -7,10 +7,10 @@
 - Adriano Villaroel
 - Sebastián Reyes
 
-##Profesor
+## Profesor
 
-##Auxiliar
+## Auxiliar
 
-##Ayudantes
+## Ayudantes
 
-##Índice de contenidos
+## Índice de contenidos
