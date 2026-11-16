@@ -43,11 +43,4 @@ Es importante definir que el alcance del proyecto se centra en la integración e
 
 # Listado de materiales
 ## Hardware
-Estructura
-Componente	Cant.	Material	Proceso	Archivo asociado
-Cabeza EVA	1	PETG y PLA	Impresión 3D	Cabeza EVA, parte trasera y delantera
-Carcasa EVA	1	PETG	Impresión 3D	Carcasas
-Placas	3	Acrílico	Corte láser	Placa base, media y superior
-Barras estructurales	8	PLA	Impresión 3D	Barras 40mm y 50mm
-Ruedas	2	Plástico	-	-
-Pernos	8	Acero comercial	-	
+### Estructura
